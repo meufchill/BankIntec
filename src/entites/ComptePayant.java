@@ -9,4 +9,9 @@ public class ComptePayant extends Compte{
 
     public ComptePayant() {
     }
+
+    @Override
+    public String toString() {
+        return super.toString();
+    }
 }
