@@ -99,4 +99,21 @@ public class Personne {
 
     public Personne() {
     }
+
+    @Override
+    public String toString() {
+        String s= "Personne{" +
+                "id=" + id +
+                ", nom='" + nom + '\'' +
+                ", prenom='" + prenom + '\'' +
+                ", age=" + age +
+                ", adresse='" + adresse + '\'' +
+                ", phone='" + phone + '\'' +
+                ", naissance=" + naissance +
+                ", createDate=" + createDate +
+                ", updatedDate=" + updatedDate +
+                '}';
+        System.out.println(s);
+        return s;
+    }
 }

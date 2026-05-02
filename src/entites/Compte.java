@@ -67,7 +67,20 @@ public class Compte {
     public void retirer(float mt) {
         if (mt < solde) solde -= mt;
     }
-    public String toString(){
+    public String toString2(){
         return("Code="+code+" Solde="+solde);
+    }
+
+    @Override
+    public String toString() {
+        String s= "Compte{" +
+                "code=" + code +
+                ", nbCompte=" + nbCompte +
+                ", solde=" + solde +
+                ", createdDate=" + createdDate +
+                ", udpatedDate=" + udpatedDate +
+                '}';
+        System.out.println(s);
+        return s;
     }
 }

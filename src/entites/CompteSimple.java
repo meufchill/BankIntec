@@ -2,7 +2,7 @@ package entites;
 
 import java.util.Date;
 
-public class CompteSimple extends Compte{
+public class CompteSimple extends Compte {
     private float decouvert;
 
     public CompteSimple() {
@@ -21,13 +21,22 @@ public class CompteSimple extends Compte{
         super.retirer(mt);
     }
 
-    public CompteSimple(int code, int nbCompte, float solde, Date createdDate, Date udpatedDate) {
+    public CompteSimple(int code, int nbCompte, float solde, Date createdDate, Date udpatedDate, float decouvert) {
         super(code, nbCompte, solde, createdDate, udpatedDate);
+        this.decouvert = decouvert;
+    }
+
+    public CompteSimple(float decouvert) {
+        this.decouvert = decouvert;
     }
 
     @Override
     public String toString() {
-        return super.toString();
+        String s = "CompteSimple{" +
+                "decouvert=" + decouvert +
+                '}';
+        System.out.println(s);
+        return s;
     }
 }
 
