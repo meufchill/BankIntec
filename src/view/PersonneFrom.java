@@ -71,7 +71,7 @@ public class PersonneFrom extends JFrame{
     public static void main(String[] args) {
         // Lancement de l'interface
         SwingUtilities.invokeLater(() -> {
-            new PersonneFrom().setVisible(true);
+            new PersonneFrom() .setVisible(true);
         });
     }
 }
